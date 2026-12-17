@@ -1,0 +1,97 @@
+{
+  "slug": "umh617",
+  "name": "umh617",
+  "tagline": "Metodología de investigación I (UMH 617)",
+  "description": "Ocho laboratorios, práctica de datos con sintaxis de SPSS y Python, editor de protocolo y simulacro de examen para Metodología de investigación I. Máster Universitario en Investigación Clínica y Quirúrgica de la UMH.",
+  "eyebrow": "UMH 617 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "De la duda clínica *al dato que la responde*",
+  "lede": "Ocho laboratorios, práctica de datos y simulacro de examen.",
+  "logo_icon": "search",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "practica.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh617 · Research methodology I"
+    },
+    "pt": {
+      "title": "umh617 · Metodologia de investigação I"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Emilio Flores Pardo",
+      "orcid": "0000-0001-7524-0808",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "José Antonio Quesada Rico",
+      "orcid": "0000-0002-6947-7531",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Concepción Carratalá Munuera",
+      "orcid": "0000-0002-1303-6294",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Lucy Anne Parker",
+      "orcid": "0000-0002-2362-4057",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Purificación González Delgado",
+      "orcid": "0000-0002-1192-8475",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Javier Muriel Serrano",
+      "orcid": "0000-0003-0048-9451",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Dolores Marhuenda Amorós",
+      "orcid": "0000-0002-2192-5497",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María José Prieto Castelló",
+      "orcid": "0000-0002-8897-5392",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Domingo Orozco Beltrán",
+      "orcid": "0000-0002-8231-2635",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ],
+  "python": true
+}

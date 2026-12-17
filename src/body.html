@@ -1,0 +1,115 @@
+<div class="topbar">
+  <div class="tb-in">
+    <button class="logo" id="goHome" type="button"><span class="anv"><svg class="i"><use href="#i-search"/></svg></span><span>umh<em>617</em></span></button>
+    <nav class="stepper" id="stepper" aria-label="Pasos" data-i18n-attr="aria-label:Pasos"></nav>
+    <div class="tb-tools"><div class="tb-lang" id="langBox"><select id="selLang" class="tb-sel" aria-label="Idioma" data-i18n-attr="aria-label:Idioma"></select></div><button class="tb-btn" id="btnIA" type="button"><svg class="i"><use href="#i-key"/></svg><span class="lbl" data-i18n="IA">IA</span></button><button class="tb-btn" id="btnHelp" type="button"><svg class="i"><use href="#i-help"/></svg><span class="lbl" data-i18n="Ayuda">Ayuda</span></button></div>
+  </div>
+  <div class="progress"><span id="progBar"></span></div>
+</div>
+
+<main id="app">
+<div class="fa-demo" id="demoBar" hidden role="status"><span data-i18n="u.demo">Estás viendo datos de demostración: nada de lo que hagas aquí se mezcla con tu progreso.</span> <button class="btn btn-sm btn-ghost" id="btnSalirDemo" type="button" data-i18n="Salir del ejemplo">Salir del ejemplo</button></div>
+
+<!-- 0 · INICIO -->
+<section class="screen" data-step="0">
+  <div class="hero">
+    <p class="eyebrow" data-i18n="hero.eyebrow">UMH 617 · Máster Universitario en Investigación Clínica y Quirúrgica</p>
+    <h1 data-i18n="hero.h1">De la duda clínica <em>al dato que la responde</em></h1>
+    <p class="lede" data-i18n="hero.lede">Un solo estudio ficticio, de principio a fin: ¿la anemia antes de operar aumenta la infección de la herida? Ocho laboratorios para diseñarlo, una base de datos para analizarlo con sintaxis de SPSS y Python, un protocolo propio y un simulacro de examen. Funciona sin clave de IA.</p>
+    <div class="actions"><button class="btn btn-primary btn-big" id="btnStart" type="button"><svg class="i"><use href="#i-play"/></svg><span data-i18n="s.empezar">Empezar</span></button><button class="btn btn-ghost btn-big" id="btnEjemplo" type="button"><svg class="i"><use href="#i-eye"/></svg><span data-i18n="s.ejemplo">Ver un ejemplo</span></button></div>
+    <p class="fa-inicio" id="inicioProj"></p>
+    <div class="fa-autores"><span class="fa-autores-cap" data-i18n="Autores">Autores</span>
+      <div class="fa-autor"><span class="fa-av" style="--c:#BD2A34">FB</span><div><b>Fernando Borrás Rocher</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-5519-4573" target="_blank" rel="noopener">ORCID 0000-0002-5519-4573</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#8A3B12">EF</span><div><b>Emilio Flores Pardo</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0001-7524-0808" target="_blank" rel="noopener">ORCID 0000-0001-7524-0808</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#1D6A9C">JQ</span><div><b>José Antonio Quesada Rico</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-6947-7531" target="_blank" rel="noopener">ORCID 0000-0002-6947-7531</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#0F6B6B">CC</span><div><b>Concepción Carratalá Munuera</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-1303-6294" target="_blank" rel="noopener">ORCID 0000-0002-1303-6294</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#A66A00">LP</span><div><b>Lucy Anne Parker</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-2362-4057" target="_blank" rel="noopener">ORCID 0000-0002-2362-4057</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#4A4245">PG</span><div><b>María Purificación González Delgado</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-1192-8475" target="_blank" rel="noopener">ORCID 0000-0002-1192-8475</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#34558B">JM</span><div><b>Javier Muriel Serrano</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0003-0048-9451" target="_blank" rel="noopener">ORCID 0000-0003-0048-9451</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#6A4C93">DM</span><div><b>Dolores Marhuenda Amorós</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-2192-5497" target="_blank" rel="noopener">ORCID 0000-0002-2192-5497</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#7A4A2B">MP</span><div><b>María José Prieto Castelló</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-8897-5392" target="_blank" rel="noopener">ORCID 0000-0002-8897-5392</a></div></div>
+      <div class="fa-autor"><span class="fa-av" style="--c:#2B7157">DO</span><div><b>Domingo Orozco Beltrán</b><small>Universidad Miguel Hernández de Elche</small><a class="fa-orcid" href="https://orcid.org/0000-0002-8231-2635" target="_blank" rel="noopener">ORCID 0000-0002-8231-2635</a></div></div>
+    </div>
+  </div>
+  <h2 class="sec-title" data-i18n="Cómo funciona">Cómo funciona</h2>
+  <div class="journey" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    <div class="jstop" style="--c:#BD2A34"><span class="jn">1</span><div class="ji"><svg class="i"><use href="#i-bulb"/></svg></div><b data-i18n="s.j1b">Predice</b><span data-i18n="s.j1s">Antes de tocar nada, apuestas por una respuesta y dices cuánta confianza tienes.</span></div>
+    <div class="jstop" style="--c:#1D6A9C"><span class="jn">2</span><div class="ji"><svg class="i"><use href="#i-flask"/></svg></div><b data-i18n="s.j2b">Experimenta</b><span data-i18n="s.j2s">Lo compruebas en un simulador y ves qué cambia.</span></div>
+    <div class="jstop" style="--c:#2B7157"><span class="jn">3</span><div class="ji"><svg class="i"><use href="#i-pencil"/></svg></div><b data-i18n="s.j3b">Explica</b><span data-i18n="s.j3s">Escribes el porqué; el código detecta los conceptos clave.</span></div>
+    <div class="jstop" style="--c:#A66A00"><span class="jn">4</span><div class="ji"><svg class="i"><use href="#i-route"/></svg></div><b data-i18n="s.j4b">Practica</b><span data-i18n="s.j4s">Retos nuevos corregidos por código, con repaso espaciado y una ruta según tu dominio.</span></div>
+  </div>
+  <h2 class="sec-title" data-i18n="Los ocho laboratorios">Los ocho laboratorios</h2>
+  <div class="fa-labs" id="inicioLabs"></div>
+  <h2 class="sec-title" data-i18n="Y para poner en práctica lo aprendido">Y para poner en práctica lo aprendido</h2>
+  <div class="fa-labs">
+    <button type="button" class="fa-lcard" style="--c:#6A4C93" data-ir="datos"><span class="fa-lt"><svg class="i"><use href="#i-grid"/></svg><span data-i18n="Práctica de datos">Práctica de datos</span></span><small data-i18n="s.pd.p">Una base de 420 pacientes ficticios, distinta para cada persona. Tablas como las de SPSS, su sintaxis y el mismo análisis en Python, sin salir de la app.</small></button>
+    <button type="button" class="fa-lcard" style="--c:#2B7157" data-ir="prot"><span class="fa-lt"><svg class="i"><use href="#i-pencil"/></svg><span data-i18n="Mi protocolo">Mi protocolo</span></span><small data-i18n="s.pr.p">Los diez apartados que pide la guía, con una pista en cada uno y descarga en Word.</small></button>
+    <button type="button" class="fa-lcard" style="--c:#BD2A34" data-ir="examen"><span class="fa-lt"><svg class="i"><use href="#i-quiz"/></svg><span data-i18n="s.ex.h">Simulacro de examen</span></span><small data-i18n="s.ex.p">Cuarenta preguntas en una hora; cada cuatro fallos restan un acierto.</small></button>
+  </div>
+  <h2 class="sec-title" data-i18n="Objetivos de la guía docente">Objetivos de la guía docente</h2>
+  <div class="card" id="inicioRA"></div>
+  <h2 class="sec-title" data-i18n="Dónde va cada cosa">Dónde va cada cosa</h2>
+  <div class="zonas"><div class="zona l"><h4 data-i18n="Siempre en tu ordenador">Siempre en tu ordenador</h4><ul data-i18n="s.zl">
+<li>Tus predicciones, respuestas, explicaciones y progreso, guardados en este navegador</li><li>Tu clave de IA</li><li>La corrección de todos los retos y los simuladores</li></ul></div>
+    <div class="zona n"><h4 data-i18n="Sale hacia tu proveedor de IA">Sale hacia tu proveedor de IA</h4><ul data-i18n="s.zn">
+<li>Solo si usas el tutor de IA: el reto, su solución resuelta (para guiarte) y lo que le escribes, con los datos personales enmascarados</li><li>Antes del primer envío ves lo que sale</li></ul></div></div>
+</section>
+
+<!-- 1 · RUTA -->
+<section class="screen" data-step="1">
+  <header class="sh" style="--c:#BD2A34"><div class="sh-ico"><svg class="i"><use href="#i-route"/></svg></div><div><p class="sh-step" data-i18n="s.ruta.k">Tu ruta</p><h2 data-i18n="s.ruta.h">¿Qué toca ahora?</h2><p class="sh-lede" data-i18n="s.ruta.lede">La ruta se recalcula tras cada respuesta: te propone el laboratorio pendiente cuyo tema dominas menos y te avisa de los repasos que tocan.</p></div></header>
+  <div id="rutaNext"></div>
+  <div class="fa-labs" id="rutaLabs"></div>
+</section>
+
+<!-- 2 · PROGRESO -->
+<section class="screen" data-step="2">
+  <header class="sh" style="--c:#2B7157"><div class="sh-ico"><svg class="i"><use href="#i-chart"/></svg></div><div><p class="sh-step" data-i18n="s.prog.k">Tu progreso</p><h2 data-i18n="s.prog.h">Lo que ya dominas</h2><p class="sh-lede" data-i18n="s.prog.lede">Dominio por tema, predicción frente a práctica y tu registro anónimo, todo calculado en este navegador.</p></div></header>
+  <div class="grid2"><div class="card" id="progPP"></div><div class="card" id="progRep"></div></div>
+  <div class="card" id="progTemas"></div>
+  <div class="card" id="progLabs"></div>
+  <div class="card" id="progExport"></div>
+</section>
+
+<!-- 3–10 · laboratorios: los crea app.js a partir de MISIONES -->
+
+<!-- 11 · PRÁCTICA DE DATOS -->
+<section class="screen" data-step="11">
+  <header class="sh" style="--c:#6A4C93"><div class="sh-ico"><svg class="i"><use href="#i-grid"/></svg></div><div><p class="sh-step" data-i18n="s.pd.k">Unidad 4 · Análisis con programas estadísticos</p><h2 data-i18n="Práctica de datos">Práctica de datos</h2><p class="sh-lede" data-i18n="s.pd.lede">Elige un procedimiento como en los menús de SPSS y mira el resultado, la sintaxis y el código de Python que hace lo mismo.</p></div></header>
+  <div id="pdVista"></div>
+  <div class="fa-lab"><div class="card" id="pdBox"></div><div class="card" id="pdTareas"></div></div>
+</section>
+
+<!-- 12 · MI PROTOCOLO -->
+<section class="screen" data-step="12">
+  <header class="sh" style="--c:#2B7157"><div class="sh-ico"><svg class="i"><use href="#i-pencil"/></svg></div><div><p class="sh-step" data-i18n="s.pr.k">Objetivo 25 de la guía</p><h2 data-i18n="Mi protocolo">Mi protocolo</h2><p class="sh-lede" data-i18n="s.pr.lede">De la pregunta al plan: escribe tu estudio apartado por apartado.</p></div></header>
+  <div class="card" id="prBox"></div>
+</section>
+
+<!-- 13 · SIMULACRO -->
+<section class="screen" data-step="13">
+  <header class="sh" style="--c:#BD2A34"><div class="sh-ico"><svg class="i"><use href="#i-quiz"/></svg></div><div><p class="sh-step" data-i18n="Simulacro">Simulacro</p><h2 data-i18n="s.ex.h">Simulacro de examen</h2><p class="sh-lede" data-i18n="s.ex.lede">Con las reglas de la guía docente y preguntas de los ocho laboratorios.</p></div></header>
+  <div class="card" id="exBox" aria-live="off"></div>
+</section>
+
+<!-- 14 · PROFESORADO -->
+<section class="screen" data-step="14">
+  <header class="sh" style="--c:#4A4345"><div class="sh-ico"><svg class="i"><use href="#i-users"/></svg></div><div><p class="sh-step" data-i18n="s.prof.k">Profesorado</p><h2 data-i18n="s.prof.h">Panel del profesorado</h2><p class="sh-lede" data-i18n="s.prof.lede">Revisa y corrige los textos de los laboratorios, y analiza los registros que el alumnado decida compartir. Nada sale de este navegador.</p></div></header>
+  <div class="card" id="profTextos"></div>
+  <div class="card" id="profRegistros"></div>
+</section>
+</main>
+
+<footer class="fa-foot"><hr><p><b>umh617</b> · Fernando Borrás Rocher, Emilio Flores Pardo, José Antonio Quesada Rico, Concepción Carratalá Munuera, Lucy Anne Parker, María Purificación González Delgado, Javier Muriel Serrano, Dolores Marhuenda Amorós, María José Prieto Castelló y Domingo Orozco Beltrán. <span data-i18n="f.pie">Iniciativa de innovación docente, no es una web oficial del máster. Los estudios y los pacientes son ficticios, y la IA puede equivocarse. Tus datos se guardan solo en este navegador.</span> <button class="fa-link" id="btnProf" type="button" data-i18n="Panel del profesorado">Panel del profesorado</button></p></footer>
+<div class="bottomnav"><div class="bn-in"><button class="btn btn-ghost" id="navBack" type="button"><svg class="i"><use href="#i-left"/></svg><span data-i18n="Atrás">Atrás</span></button><div class="bn-hint" id="navHint"></div><button class="btn btn-primary" id="navNext" type="button"><span id="navNextTxt">Siguiente</span><svg class="i"><use href="#i-right"/></svg></button></div></div>
+
+<div class="modal" id="mIA" role="dialog" aria-modal="true" aria-labelledby="mIAT"><div class="modal-box"><div class="modal-head"><h2 id="mIAT" data-i18n="Inteligencia artificial">Inteligencia artificial</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body">
+  <p class="help" data-i18n="u.ia.intro">La IA es opcional: los laboratorios, la práctica de datos y el simulacro funcionan sin clave. Con tu clave se activa un tutor que te guía paso a paso sin darte la respuesta.</p>
+  <div class="field"><label for="selProv" data-i18n="Proveedor">Proveedor</label><select id="selProv"><option value="openai">OpenAI</option><option value="gemini">Google Gemini</option><option value="anthropic">Anthropic Claude</option></select></div>
+  <div class="field"><label for="apiKey" data-i18n="Tu clave de API">Tu clave de API</label><div class="keyrow"><input type="password" id="apiKey" autocomplete="off"><button class="eye" id="btnEye" type="button" aria-label="Ver" data-i18n-attr="aria-label:Ver"><svg class="i"><use href="#i-eye"/></svg></button></div></div>
+  <div class="field"><label for="selModelo" data-i18n="Modelo">Modelo</label><select id="selModelo"></select><input type="text" id="modelo" hidden autocomplete="off" placeholder="Escribe el nombre exacto del modelo" data-i18n-attr="placeholder:Escribe el nombre exacto del modelo" style="margin-top:8px"></div>
+  <div class="actions"><button class="btn btn-ghost btn-sm" id="btnModelos" type="button" data-i18n="Ver los modelos de mi clave">Ver los modelos de mi clave</button></div>
+  <p class="help" id="iaEstado" data-i18n="f.ia.ayuda">La clave se guarda solo en este navegador y se envía únicamente a tu proveedor. Cada persona usa la suya y paga su propio uso. Elige un modelo económico: este uso no necesita el más potente.</p></div></div></div>
+<div class="modal" id="mEnvio" role="dialog" aria-modal="true" aria-labelledby="mEnT"><div class="modal-box"><div class="modal-head"><h2 id="mEnT" data-i18n="Esto es lo que saldría hacia tu proveedor de IA">Esto es lo que saldría hacia tu proveedor de IA</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><div id="envioInfo"></div><pre class="fa-pre" id="envioTxt"></pre><label class="fa-chk" style="margin:12px 0"><input type="checkbox" id="envioOk"> <span data-i18n="f.envio.chk">He revisado la muestra y confirmo que puede salir de mi ordenador.</span></label><div class="actions"><button class="btn btn-primary" id="envioSi" type="button" disabled data-i18n="s.enviar">Enviar</button><button class="btn btn-ghost" id="envioNo" type="button" data-i18n="Cancelar">Cancelar</button></div></div></div></div>
+<div class="modal" id="mHelp" role="dialog" aria-modal="true" aria-labelledby="mHelpT"><div class="modal-box"><div class="modal-head"><h2 id="mHelpT" data-i18n="Ayuda">Ayuda</h2><button type="button" data-close data-i18n="Cerrar">Cerrar</button></div><div class="modal-body"><div class="glos" id="glos"></div><h3 data-i18n="Referencias">Referencias</h3><ol class="fa-refs" id="refs"></ol></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
